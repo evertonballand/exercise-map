@@ -1,7 +1,11 @@
-// const { books } = require('./data/library');
+const { books } = require('./data/library');
 
+// eslint-disable-next-line arrow-body-style
 const formatedBookNames = () => {
-  // escreva seu código aqui
+  // eslint-disable-next-line arrow-body-style
+  return books.map((element) => {
+    return `${element.name} - ${element.genre} - ${element.author.name}`;
+  });
 };
 
 module.exports = { formatedBookNames };

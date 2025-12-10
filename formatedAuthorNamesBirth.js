@@ -1,7 +1,12 @@
-// const { books } = require('./data/library');
+/* eslint-disable arrow-body-style */
+const { books } = require('./data/library');
 
 const formatedAuthorNamesBirth = () => {
-  // escreva seu código aqui
+  return books.map((element) => {
+    return `${element.author.name} - ${element.author.birthYear}`;
+  });
 };
+
+console.log(formatedAuthorNamesBirth());
 
 module.exports = { formatedAuthorNamesBirth };
